@@ -1,12 +1,79 @@
-<!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>France 2027 : jeu politique</title><link rel="icon" type="image/png" href="assets/icons/favicon.png">
-<meta name="description" content="Un jeu gratuit, neutre et sans publicité : gouvernez la France jusqu'à la présidentielle de 2027.">
-<style>body{font:17px/1.55 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:#17303a;background:#f6f3ea;margin:0}
-main{max-width:620px;margin:0 auto;padding:40px 20px 48px}h1{font-size:30px;margin:0 0 10px}a{color:#17566b}
-ul{padding-left:20px;line-height:2}.muted{color:#5a6b70;font-size:14px}</style></head>
-<body><main><h1>France 2027 : jeu politique</h1>
-<p>Gouvernez la France jusqu'à la présidentielle de 2027, semaine après semaine, à partir de faits réels et sourcés.</p>
-<p>Gratuit, sans publicité, sans compte. Le jeu ne soutient aucun parti ni aucun candidat. Disponible sur iPhone et iPad.</p>
-<ul><li><a href="mentions.html">Mentions légales</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="conditions.html">Conditions d'utilisation</a></li><li><a href="contact.html">Contact</a></li><li><a href="neutralite.html">Notre neutralité</a></li></ul>
-<p class="muted">Contact : <a href="mailto:contact@boussole-jeu.fr">contact@boussole-jeu.fr</a></p></main></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>France 2027 : jeu politique</title>
+<meta name="description" content="Gouvernez la France jusqu'à la présidentielle de 2027, semaine après semaine, à partir de faits réels et sourcés. Neutre, gratuit, sans publicité, sans compte.">
+<meta property="og:title" content="France 2027 : jeu politique">
+<meta property="og:description" content="Neutre. Sourcé. Gratuit. Gouvernez la France jusqu'à la présidentielle.">
+<meta property="og:image" content="https://france2027app.github.io/assets/img/entete.webp">
+<link rel="icon" href="assets/icons/favicon.png">
+<style>
+@font-face{font-family:"Bricolage";src:url(assets/fonts/bricolage-latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--sea:#3EC3E0;--ink:#17323A;--ink2:#3B5A61;--paper:#FFFDF7;--line:#CFDEDD;--roof:#E07A45}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.55 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--sea)}
+h1,h2,.tag{font-family:"Bricolage",-apple-system,system-ui,sans-serif;font-weight:800;letter-spacing:-.02em}
+.p{color:var(--roof)}
+header{max-width:1100px;margin:0 auto;padding:28px 20px 0}
+.tag{display:inline-block;background:var(--paper);border:3px solid var(--line);border-radius:22px;padding:6px 18px;font-size:22px}
+.hero{max-width:1100px;margin:0 auto;padding:10px 20px 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+h1{font-size:clamp(44px,7vw,86px);line-height:.98;margin:18px 0 14px}
+.lead{font-size:20px;color:var(--ink2);font-weight:600;margin:0 0 18px}
+.dispo{display:inline-block;background:var(--ink);color:#fff;border-radius:14px;padding:12px 20px;font-weight:700}
+.hero img{width:100%;height:auto}
+section{background:var(--paper);border-top:3px solid var(--line)}
+.wrap{max-width:1100px;margin:0 auto;padding:44px 20px}
+h2{font-size:clamp(30px,4vw,44px);margin:0 0 20px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border:2px solid var(--line);border-radius:18px;padding:18px 20px;background:#fff}
+.card b{display:block;font-family:"Bricolage",system-ui,sans-serif;font-size:21px;margin-bottom:4px}
+.card p{margin:0;color:var(--ink2)}
+.shots{display:flex;gap:16px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.shots img{flex:0 0 auto;width:230px;height:auto;border-radius:18px;border:2px solid var(--line);scroll-snap-align:start}
+footer{background:var(--ink);color:#dfe9eb}
+footer .wrap{padding:28px 20px;font-size:15px}
+footer a{color:#fff;margin-right:16px}
+.band{height:8px;background:linear-gradient(90deg,#002395 33.3%,#fff 33.3% 66.6%,#ED2939 66.6%)}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><span class="tag">France 2027</span></header>
+<div class="hero">
+  <div>
+    <h1>Neutre<span class="p">.</span><br>Sourcé<span class="p">.</span><br>Gratuit<span class="p">.</span></h1>
+    <p class="lead">Gouvernez la France jusqu'à la présidentielle de 2027, semaine après semaine, à partir de faits réels.</p>
+    <span class="dispo">Bientôt sur l'App Store · iPhone et iPad</span>
+  </div>
+  <img src="assets/img/entete.webp" width="1100" height="1001" alt="Une île aux contours de la France avec une usine, une éolienne, un hôpital, une foule, un caddie et une frégate.">
+</div>
+<section><div class="wrap">
+  <h2>Jusqu'en 2027, à vous de trancher<span class="p">.</span></h2>
+  <div class="cols">
+    <div class="card"><b>De vraies situations</b><p>Retraites, énergie, logement, sécurité… tirées de l'actualité, avec leurs chiffres.</p></div>
+    <div class="card"><b>Six jauges à surveiller</b><p>Pouvoir d'achat, emploi, climat, cohésion sociale, souveraineté, services publics. Et la dette.</p></div>
+    <div class="card"><b>Ce qui s'est vraiment passé</b><p>Après chaque choix, les faits datés et les sources à vérifier soi-même.</p></div>
+    <div class="card"><b>Des idées de tous les bords</b><p>Chiffrées, avec ce qu'elles apportent et ce qui peut coincer.</p></div>
+    <div class="card"><b>Aucune consigne de vote</b><p>Le jeu ne soutient aucun parti ni aucun candidat. <a href="neutralite.html">Notre neutralité</a></p></div>
+    <div class="card"><b>Rien à donner</b><p>Sans compte, sans publicité, sans collecte de données. Tout reste sur votre appareil.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2>Aperçu<span class="p">.</span></h2>
+  <div class="shots">
+    <img src="assets/img/ecran1.webp" width="540" height="1174" alt="Gouvernez la France jusqu'en 2027" loading="lazy">
+    <img src="assets/img/ecran2.webp" width="540" height="1174" alt="Retraites, SMIC, énergie : à vous de trancher" loading="lazy">
+    <img src="assets/img/ecran3.webp" width="540" height="1174" alt="Chaque choix fait bouger le pays" loading="lazy">
+    <img src="assets/img/ecran4.webp" width="540" height="1174" alt="Tout le monde est content… et la dette ?" loading="lazy">
+    <img src="assets/img/ecran5.webp" width="540" height="1174" alt="Puis découvrez ce qui s'est vraiment passé" loading="lazy">
+    <img src="assets/img/ecran7.webp" width="540" height="1174" alt="Où penchent vos choix ?" loading="lazy">
+  </div>
+</div></section>
+<footer><div class="band"></div><div class="wrap">
+  <a href="mentions.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="neutralite.html">Neutralité</a><a href="contact.html">Contact</a>
+  <p>Contact : <a href="mailto:contact@boussole-jeu.fr">contact@boussole-jeu.fr</a></p>
+</div></footer>
+</body>
+</html>
